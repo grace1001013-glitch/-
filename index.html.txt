@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>關西 7天6夜行程 2027 | Travel Assistant</title>
+<style>
+/* ── TicNote Topbar ── */
+:root{--ticnote-brand:#26B2BF;--ticnote-badge:#79F2F2;--ticnote-line:#e5e7eb;--ticnote-muted:#64748b;--ticnote-text:#0f172a}
+.meta-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 32px;border-bottom:1px solid var(--ticnote-line);background:#ffffff!important;color:var(--ticnote-text)!important;box-sizing:border-box}
+.meta-brand,.meta-right{display:flex;align-items:center;gap:12px;min-width:0}
+.meta-logo{height:28px;width:28px;display:block;object-fit:contain;flex:0 0 auto}
+.meta-divider{width:1px;height:18px;background:var(--ticnote-line);flex:0 0 auto}
+.meta-tagline{font-size:11px;font-weight:650;line-height:1.2;color:var(--ticnote-muted);letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta-tag{display:inline-flex;align-items:center;min-height:22px;padding:3px 9px;border-radius:999px;background:rgba(121,242,242,.28);color:#057985;border:1px solid rgba(38,178,191,.28);font-size:10px;font-weight:800;line-height:1;text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}
+.meta-date{color:var(--ticnote-muted);font-size:12px;font-weight:500;white-space:nowrap}
+@media(max-width:600px){.meta-bar{align-items:flex-start;flex-direction:column;padding:14px 16px}.meta-right{width:100%;justify-content:space-between}.meta-tagline,.meta-date{display:none}}
+
+/* ── Warm Ink Theme ── */
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#fdf6ec;color:#5c3d1e;font-family:system-ui,'Segoe UI',sans-serif;font-size:15px;line-height:1.75}
+a{color:#6b4c2a;text-decoration:underline}
+a:hover{color:#c0855a}
+
+/* Header */
+.trip-header{background:#6b4c2a;color:#fdf6ec;padding:48px 32px 40px;text-align:center}
+.trip-header h1{font-family:Georgia,serif;font-size:clamp(2rem,5vw,3.2rem);font-weight:700;letter-spacing:.02em;margin-bottom:10px;color:#fff}
+.trip-header .subtitle{font-size:14px;color:#e8d5b0;letter-spacing:.08em;text-transform:uppercase;margin-bottom:18px}
+.trip-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 24px;font-size:13px;color:#d4b896;font-family:'Courier New',Consolas,monospace}
+.trip-meta span::before{content:'◆ '}
+
+/* Hotel strip */
+.hotel-strip{background:#fffdf7;border-bottom:1px solid #e8d5b0;padding:14px 32px;display:flex;flex-wrap:wrap;gap:8px 32px;font-size:13px;color:#9c7a5a;justify-content:center}
+.hotel-strip strong{color:#6b4c2a}
+
+/* Day section */
+.day-section{max-width:1100px;margin:0 auto;padding:32px 20px 0}
+.day-row{display:flex;flex-direction:column;gap:16px;padding-bottom:32px;border-bottom:1px solid #e8d5b0;margin-bottom:0}
+.day-row:last-child{border-bottom:none}
+.day-label{display:flex;align-items:flex-start;gap:10px;padding-top:4px}
+.day-num{font-family:Georgia,serif;font-size:2.4rem;font-weight:700;color:#c0855a;line-height:1}
+.day-info{display:flex;flex-direction:column}
+.day-title{font-family:Georgia,serif;font-size:.85rem;font-weight:600;color:#6b4c2a}
+.day-date{font-size:11px;color:#9c7a5a;font-family:'Courier New',Consolas,monospace;margin-top:2px}
+.day-city-badge{display:inline-block;background:#c0855a;color:#fff;font-size:10px;padding:2px 8px;border-radius:2px;margin-top:5px;font-weight:700;letter-spacing:.05em}
+.day-city-badge.osaka{background:#0071e3}
+
+.activities-grid{display:grid;grid-template-columns:1fr;gap:12px}
+
+/* Activity card */
+.activity-card{background:#fffdf7;border:1px solid #d4b896;border-radius:4px;overflow:hidden}
+.card-summary{padding:12px 14px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.time{font-family:'Courier New',Consolas,monospace;font-size:12px;color:#9c7a5a;flex-shrink:0}
+.name{font-weight:600;color:#2c1a0e;font-size:14px;flex:1;min-width:100px}
+.tag{font-size:10px;padding:2px 8px;border-radius:2px;border:1px solid #d4b896;color:#9c7a5a;white-space:nowrap;font-family:'Courier New',Consolas,monospace;text-transform:uppercase}
+.tag.food{border-color:#c0855a;color:#c0855a}
+.tag.transit{border-color:#6b4c2a;color:#6b4c2a}
+.tag.onsen{border-color:#c0855a;color:#c0855a;background:#fff5ee}
+.tag.usj{border-color:#0071e3;color:#0071e3;background:#f0f7ff}
+.tag.shopping{border-color:#6f42c1;color:#6f42c1}
+
+details.card-details summary{padding:8px 14px;font-size:12px;color:#9c7a5a;cursor:pointer;list-style:none;border-top:1px dashed #e8d5b0;background:#fdf6ec;user-select:none}
+details.card-details summary::-webkit-details-marker{display:none}
+details.card-details summary::before{content:'▸ ';color:#c0855a}
+details[open].card-details summary::before{content:'▾ ';color:#c0855a}
+details.card-details summary:hover{color:#6b4c2a}
+.card-body{padding:12px 14px;border-top:1px solid #e8d5b0;display:flex;flex-direction:column;gap:7px}
+.card-body p{font-size:13px;color:#5c3d1e;display:flex;align-items:flex-start;gap:7px}
+.card-body p svg{flex-shrink:0;margin-top:2px}
+.card-body .hours{font-family:'Courier New',Consolas,monospace;font-size:12px;color:#9c7a5a}
+.card-body .tip{font-style:italic;color:#9c7a5a;font-size:12px}
+.card-body .warn{color:#b45309;font-size:12px;font-style:italic}
+.book-btn{display:inline-block;background:#6b4c2a;color:#fff;padding:6px 14px;border-radius:3px;font-size:12px;text-decoration:none;margin-top:4px;width:fit-content}
+.book-btn:hover{background:#c0855a;color:#fff}
+.book-btn.usj-btn{background:#0071e3}
+.book-btn.usj-btn:hover{background:#0051a3}
+
+/* Restaurant section */
+.meal-section{margin-top:16px}
+.meal-label{font-size:11px;font-weight:700;color:#9c7a5a;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px;font-family:'Courier New',Consolas,monospace}
+.restaurant-card{background:#fff5ee;border:1px solid #e8d5b0;border-radius:4px;padding:12px 14px;margin-bottom:8px}
+.restaurant-card .r-name{font-weight:700;color:#2c1a0e;font-size:14px;margin-bottom:3px}
+.restaurant-card .r-meta{font-size:12px;color:#9c7a5a;font-family:'Courier New',Consolas,monospace;margin-bottom:5px}
+.restaurant-card .r-tips{font-size:13px;color:#5c3d1e}
+.restaurant-card .r-booking{font-size:12px;color:#6b4c2a;margin-top:4px}
+.restaurant-card .r-transit{font-size:12px;color:#9c7a5a;display:flex;align-items:center;gap:5px;margin-top:3px}
+
+/* Venue notice */
+.venue-notice{background:#fff8f0;border:1px solid #e8c89a;border-left:3px solid #c0855a;border-radius:4px;padding:12px 14px;margin-top:12px}
+.venue-notice h4{font-family:Georgia,serif;font-size:13px;color:#6b4c2a;margin-bottom:8px}
+.venue-notice ul{padding-left:16px;font-size:12px;color:#5c3d1e;line-height:1.8}
+
+/* USJ special */
+.usj-banner{background:#e8f0ff;border:1px solid #b3ceff;border-left:3px solid #0071e3;border-radius:4px;padding:12px 14px;margin-top:12px}
+.usj-banner h4{font-size:13px;color:#0051a3;margin-bottom:8px;font-weight:700}
+.usj-banner ul{padding-left:16px;font-size:12px;color:#1d3a6a;line-height:1.8}
+
+/* Section headers */
+.section-header{padding:28px 20px 0;max-width:1100px;margin:0 auto}
+.section-header h2{font-family:Georgia,serif;font-size:1.4rem;color:#6b4c2a;padding-bottom:8px;border-bottom:1px dashed #e8d5b0;margin-bottom:0}
+
+/* Concierge */
+.concierge{background:#fdf6ec;border-top:2px solid #e8d5b0;padding:40px 20px;margin-top:40px}
+.concierge h2{font-family:Georgia,serif;font-size:1.4rem;color:#6b4c2a;text-align:center;margin-bottom:24px}
+.concierge-grid{display:grid;grid-template-columns:1fr;gap:16px;max-width:900px;margin:0 auto}
+.concierge-card{background:#fffdf7;border:1px solid #d4b896;border-radius:4px;padding:20px}
+.concierge-card h3{font-family:Georgia,serif;font-size:1rem;color:#6b4c2a;margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid #e8d5b0}
+.concierge-card ul{padding-left:18px;font-size:13px;color:#5c3d1e;line-height:2}
+.concierge-card p{font-size:13px;color:#5c3d1e;line-height:1.9}
+
+/* Desktop */
+@media(min-width:768px){
+.day-row{flex-direction:row;align-items:flex-start}
+.day-label{width:100px;flex-shrink:0;position:sticky;top:80px}
+.activities-grid{flex:1;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));align-items:start}
+.concierge-grid{grid-template-columns:1fr 1fr}
+.day-num{font-size:3rem}
+}
+@media(min-width:1024px){
+.trip-header{padding:56px 48px 48px}
+.day-section{padding:32px 48px 0}
+.section-header{padding:28px 48px 0}
+}
+</style>
+</head>
+<body>
+
+<!-- TicNote Topbar -->
+<div class="meta-bar" data-agent-name="Travel Assistant">
+<div class="meta-brand">
+<svg class="meta-logo" aria-label="TicNote" role="img" viewBox="0 0 28 28" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<title>logo</title>
+<defs>
+<linearGradient x1="40.0497765%" y1="8.21786557%" x2="57.981802%" y2="74.8139004%" id="lg1"><stop stop-color="#00787D" offset="0%"></stop><stop stop-color="#00A3A9" offset="100%"></stop></linearGradient>
+<linearGradient x1="58.3617728%" y1="2.53966718%" x2="41.7360669%" y2="100%" id="lg2"><stop stop-color="#00D6E0" offset="0%"></stop><stop stop-color="#00C6D0" offset="39.0280387%"></stop><stop stop-color="#00B1B9" offset="99.9972684%"></stop></linearGradient>
+<linearGradient x1="62.4295868%" y1="2.53966718%" x2="37.7158497%" y2="100%" id="lg3"><stop stop-color="#00D6E0" offset="0%"></stop><stop stop-color="#00C6D0" offset="39.0280387%"></stop><stop stop-color="#00B1B9" offset="99.9972684%"></stop></linearGradient>
+<linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="lg4"><stop stop-color="#00D9E1" offset="0%"></stop><stop stop-color="#00D9E1" offset="100%"></stop></linearGradient>
+</defs>
+<g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+<g>
+<polygon fill="url(#lg1)" points="15.4444933 16.6903284 14.614516 23.9090255 8.88012777 15.8574019 11.9736793 9.19398919"></polygon>
+<path d="M0.646292396,21.8646016 L4.38145348,9.10599683 C5.12667494,7.37690254 6.99520137,6.42105989 8.83341597,6.82860029 L9.66207428,7.01231754 C11.4053356,7.39880636 12.5173987,9.11071556 12.1634943,10.8608828 C12.1630986,10.8628399 12.162704,10.8647884 12.1623105,10.8667283 C12.0690507,11.3265472 10.7668967,15.6568014 8.25584868,23.8574908 C7.85943357,25.1521204 6.92121056,26.2132228 5.68241879,26.759671 L4.58836193,27.2422747 C3.58537456,27.6847063 2.40964398,27.3692744 1.76280317,26.4842171 L1.35729148,25.9293648 C0.501583882,24.75852 0.238835839,23.2563963 0.646292396,21.8646016 Z" fill="url(#lg2)"></path>
+<path d="M17.0333206,9.59169288 L13.72187,20.9114572 C13.2215009,22.6323335 14.1994211,24.4353523 15.9147283,24.9544914 L16.581862,25.1564 C18.6580023,25.7847456 20.8495786,24.6067657 21.470915,22.528517 L21.6241953,22.0158245 L24.634605,11.6623815 C22.0642622,12.5463773 19.2145279,11.8588548 17.3300253,9.90008982 Z" fill="url(#lg3)"></path>
+<path d="M20.2835337,9.2502296 L20.2209645,9.26521193 C19.3371143,9.47685163 18.5406215,8.68212756 18.7502957,7.79780907 L18.7660881,7.73120304 C19.0767969,6.42076314 19.1646402,5.06736047 19.0259344,3.72775106 L19.0121956,3.59506308 C18.9137483,2.6442665 19.7485394,1.86131447 20.6910826,2.02043218 C21.9298856,2.22956371 23.1969245,2.204476 24.4264781,1.94647035 L24.5009317,1.93084724 C25.4030138,1.74155717 26.1965779,2.55281953 25.9874396,3.4505077 L25.9151973,3.7605948 C25.6217449,5.02018591 25.5463146,6.32075011 25.6921814,7.6058209 L25.6962579,7.64173373 C25.8033172,8.58491516 24.9620218,9.35975787 24.0308136,9.17562699 C22.7909133,8.93045741 21.5126935,8.95590481 20.2835337,9.2502296 Z" fill="url(#lg4)" transform="translate(22.3645,5.6258) rotate(58) translate(-22.3645,-5.6258)"></path>
+</g>
+</g>
+</svg>
+<div class="meta-divider"></div>
+<span class="meta-tagline">Travel Assistant</span>
+</div>
+<div class="meta-right">
+<span class="meta-tag">Powered by TicNote Cloud</span>
+<span class="meta-date" id="r-date"></span>
+</div>
+</div>
+
+<!-- Trip Header -->
+<header class="trip-header">
+<h1>關西 7天6夜</h1>
+<div class="subtitle">京都 · 有馬溫泉 · 大阪</div>
+<div class="trip-meta">
+<span>2027年 5月24日 — 5月30日</span>
+<span>高雄出發 · 4人同行</span>
+<span>中華航空 KHH→KIX</span>
+<span>不吃牛肉 · 不吃生食</span>
+</div>
+</header>
+
+<!-- Hotel Strip -->
+<div class="hotel-strip">
+<span><strong>京都飯店：</strong>MIMARU京都 新町三條 · 5/24–5/26（2晚）</span>
+<span><strong>大阪飯店：</strong>住一難波南 2號店 · 5/26–5/30（4晚）</span>
+</div>
+
+<!-- ═══════════════════════════════ DAY 1 ═══════════════════════════════ -->
+<div class="section-header"><h2>第一天 — 抵達京都，古都初夜</h2></div>
+<main class="day-section">
+
+<div class="day-row">
+<div class="day-label">
+<div class="day-num">1</div>
+<div class="day-info">
+<span class="day-title">抵達·祇園</span>
+<span class="day-date">5/24 Mon</span>
+<span class="day-city-badge">京都</span>
+</div>
+</div>
+<div style="flex:1">
+<div class="activities-grid">
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">15:35</span>
+<span class="name">高雄機場出發</span>
+<span class="tag transit">航班</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0112 2a8 8 0 018 8.2c0 7.3-8 11.8-8 11.8z"/></svg>中華航空 CI151 · KHH 15:35 → KIX 19:35（飛行約3小時）</p>
+<p class="hours">去程最低價 TWD 16,362/人（含稅來回）</p>
+<p class="tip">建議提早2小時到高雄小港機場辦理登機</p>
+<p class="warn">請於出發前至中華航空官網確認班機時刻</p>
+</div>
+</details>
+</article>
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">20:30</span>
+<span class="name">KIX → 京都（電車）</span>
+<span class="tag transit">交通</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/><circle cx="8" cy="17" r="1"/><circle cx="16" cy="17" r="1"/></svg>JR Haruka 特急列車 · 關西機場→京都站 · 約75分鐘</p>
+<p class="hours">費用：¥3,640（一般票），ICOCA+Haruka 外國人優惠票 ¥2,200</p>
+<p class="tip">建議購買 ICOCA 交通卡，全程方便刷卡</p>
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>京都站→飯店步行約10分鐘（MIMARU 新町三條）</p>
+</div>
+</details>
+</article>
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">22:00</span>
+<span class="name">祇園花見小路夜遊</span>
+<span class="tag">散步</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p class="hours">全天開放 · 免費進入</p>
+<p class="tip">夜晚人潮較少，最能感受京都古都氛圍，若幸運可見藝妓</p>
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>京都市巴士 → 祇園站 · 步行3分鐘</p>
+<p class="rules">請勿大聲喧嘩 · 禁止偷拍藝妓</p>
+</div>
+</details>
+</article>
+
+</div><!-- /grid -->
+
+<div class="meal-section">
+<div class="meal-label">晚餐推薦</div>
+<div class="restaurant-card">
+<div class="r-name">錦市場周邊串炸店（初抵晚餐輕食）</div>
+<div class="r-meta">串炸·小食 · ¥800–1,500/人 · 抵達後輕食用餐</div>
+<div class="r-tips">推薦：章魚燒、炸豆腐、大阪燒風味小食（均熟食，符合飲食限制）</div>
+<div class="r-booking">入座制，無需預約 · 抵達即點即食</div>
+<div class="r-transit">
+<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>
+京都站附近商店街步行可達
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- ═══════════════════════════════ DAY 2 ═══════════════════════════════ -->
+<div class="day-row" style="margin-top:32px">
+<div class="day-label">
+<div class="day-num">2</div>
+<div class="day-info">
+<span class="day-title">京都精華</span>
+<span class="day-date">5/25 Tue</span>
+<span class="day-city-badge">京都</span>
+</div>
+</div>
+<div style="flex:1">
+<div class="activities-grid">
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">08:00</span>
+<span class="name">伏見稻荷大社</span>
+<span class="tag">神社</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p class="hours">開放時間：全天24小時 · 免費入場</p>
+<p class="tip">早上8點前人潮最少，千本鳥居拍照最美。阿嬤可走前段鳥居即可，無需登頂</p>
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>JR奈良線 → 稻荷站 下車即達</p>
+<p><a href="https://inari.jp" target="_blank" class="book-btn">官方網站 inari.jp</a></p>
+<p class="rules">攝影開放 · 請保持安靜</p>
+</div>
+</details>
+</article>
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">10:30</span>
+<span class="name">清水寺</span>
+<span class="tag">寺廟</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p class="hours">開放時間：06:00–18:00（依季節調整） · 門票 ¥500/人</p>
+<p class="tip">清水舞台俯瞰古都絕景，5月綠意盎然。注意石板路較陡，阿嬤請注意步伐</p>
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>市巴士 206號 → 五条坂站 下車步行15分鐘</p>
+<p><a href="https://www.kiyomizudera.or.jp" target="_blank" class="book-btn">官方網站</a></p>
+<p class="rules">請依序排隊 · 部分區域禁止攝影</p>
+<p class="warn">請出發前至官網確認開放時間</p>
+</div>
+</details>
+</article>
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">13:30</span>
+<span class="name">二年坂·三年坂</span>
+<span class="tag">散步</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p class="hours">全天開放 · 免費步行</p>
+<p class="tip">京都最美石板路，兩旁有抹茶甜點、京雜貨、和服出租。適合購物伴手禮</p>
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>清水寺步行約5分鐘</p>
+<p class="rules">石板路下雨易濕滑，請注意腳步</p>
+</div>
+</details>
+</article>
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">15:30</span>
+<span class="name">金閣寺</span>
+<span class="tag">世界遺產</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p class="hours">開放時間：09:00–17:00 · 門票 ¥500/人（門票為御守朱印紙）</p>
+<p class="tip">金箔覆蓋的三層樓閣，倒映湖面，拍照絕佳。5月陽光充足，色彩最美</p>
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>市巴士 59號 → 金閣寺道站 步行3分鐘</p>
+<p><a href="https://www.shokoku-ji.jp/kinkakuji/" target="_blank" class="book-btn">官方網站</a></p>
+</div>
+</details>
+</article>
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">17:30</span>
+<span class="name">嵐山竹林·渡月橋</span>
+<span class="tag">自然</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p class="hours">竹林全天開放 · 免費 · 天龍寺庭園 ¥500</p>
+<p class="tip">黃昏時分竹林光線柔美，渡月橋夕陽倒影極美。阿嬤在渡月橋旁休息賞景即可</p>
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>JR嵯峨野線 → 嵯峨嵐山站 步行10分鐘</p>
+</div>
+</details>
+</article>
+
+</div>
+
+<div class="venue-notice">
+<h4>參觀注意 — 清水寺 / 金閣寺</h4>
+<ul>
+<li>服裝：無特別要求，建議穿著舒適好走的鞋子</li>
+<li>攝影：清水寺大部分區域可拍照；金閣寺在指定區域拍照</li>
+<li>禮儀：進入主殿前請保持安靜，不在殿內大聲交談</li>
+<li>入場：無需預訂，現場購票即可</li>
+</ul>
+</div>
+
+<div class="meal-section">
+<div class="meal-label">午餐推薦</div>
+<div class="restaurant-card">
+<div class="r-name">清水順正（おかべ家）</div>
+<div class="r-meta">豆腐料理·懷石 · ¥2,000–4,000/人 · 清水寺周邊名店</div>
+<div class="r-tips">推薦：湯葉豆腐定食、豆腐田樂（全熟食，無牛肉菜單選項）</div>
+<div class="r-booking">建議提前預約，或開店前排隊 · <span class="warn">請出發前確認營業時間與預約方式</span></div>
+<div class="r-transit"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>清水寺步行3分鐘</div>
+</div>
+<div class="meal-label" style="margin-top:12px">晚餐推薦</div>
+<div class="restaurant-card">
+<div class="r-name">嵐山 よしむら（嵯峨野湯）</div>
+<div class="r-meta">蕎麥麵·定食 · ¥1,500–2,500/人 · 渡月橋旁景觀餐廳</div>
+<div class="r-tips">推薦：鴨南蠻蕎麥（可選豬肉蕎麥）、天婦羅定食（無牛肉選項豐富）</div>
+<div class="r-booking">無需預約，開店前稍等即可入座 · <span class="warn">請出發前確認營業時間</span></div>
+<div class="r-transit"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>嵐山渡月橋旁，步行1分鐘</div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- ═══════════════════════════════ DAY 3 ═══════════════════════════════ -->
+<div class="day-row" style="margin-top:32px">
+<div class="day-label">
+<div class="day-num">3</div>
+<div class="day-info">
+<span class="day-title">有馬溫泉</span>
+<span class="day-date">5/26 Wed</span>
+<span class="day-city-badge">溫泉→大阪</span>
+</div>
+</div>
+<div style="flex:1">
+<div class="activities-grid">
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">09:00</span>
+<span class="name">退房 MIMARU，前往有馬溫泉</span>
+<span class="tag transit">交通</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>京都站 → JR至三宮站（神戶） → 神戶電鐵 → 有馬溫泉站，約75分鐘</p>
+<p class="hours">單程車資約 ¥1,500–2,000/人</p>
+<p class="tip">行李可寄存在京都站或有馬溫泉站投幣寄物櫃</p>
+</div>
+</details>
+</article>
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">10:30</span>
+<span class="name">有馬溫泉 — 金湯（太閤の湯）</span>
+<span class="tag onsen">溫泉</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p class="hours">開放時間：10:00–22:00（依設施不同） · 日歸入浴費約 ¥800–1,500/人</p>
+<p class="tip">有馬溫泉以「金湯」（含鐵紅褐色）和「銀湯」（含碳酸清澈）聞名。金湯保溫效果佳，適合阿嬤</p>
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>泡湯建議時間：2–3小時（含換衣、休息）</p>
+<p><a href="https://www.arima-onsen.com" target="_blank" class="book-btn">有馬溫泉觀光協會</a></p>
+<p class="warn">有刺青者通常不得入場，請出發前確認各設施規定</p>
+</div>
+</details>
+</article>
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">13:30</span>
+<span class="name">有馬溫泉老街散步</span>
+<span class="tag">古街</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p class="tip">有馬溫泉有1300年歷史，老街保留江戶時代街景，可購買溫泉饅頭、炭酸煎餅等伴手禮</p>
+<p class="hours">商店約 10:00–18:00</p>
+</div>
+</details>
+</article>
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">16:00</span>
+<span class="name">有馬溫泉 → 大阪難波（移動）</span>
+<span class="tag transit">交通</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>神戶電鐵 → 三宮 → 阪神電車 → 大阪難波站，約60–75分鐘</p>
+<p class="hours">車資約 ¥800–1,200/人</p>
+<p class="tip">抵達大阪後直接辦理 住一難波南 2號店 入住（check-in 16:00起）</p>
+</div>
+</details>
+</article>
+
+</div>
+
+<div class="meal-section">
+<div class="meal-label">午餐推薦（有馬溫泉）</div>
+<div class="restaurant-card">
+<div class="r-name">有馬溫泉 陶泉 御所坊</div>
+<div class="r-meta">懷石料理 · ¥3,000–5,000/人 · 溫泉老街名店</div>
+<div class="r-tips">推薦：松花堂便當、豬肉豆腐鍋（可指定無牛肉套餐）</div>
+<div class="r-booking">建議電話或官網預約 · <span class="warn">請出發前確認預約方式</span></div>
+<div class="r-transit"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>有馬溫泉站步行5分鐘</div>
+</div>
+<div class="meal-label" style="margin-top:12px">晚餐推薦（大阪抵達後）</div>
+<div class="restaurant-card">
+<div class="r-name">道頓堀 大起水産 迴轉壽司</div>
+<div class="r-meta">壽司（熟食選項豐富）· ¥1,500–2,500/人 · 道頓堀地標</div>
+<div class="r-tips">推薦：炙燒鮭魚、蝦天婦羅軍艦、茶碗蒸（可避免生食，直接選熟食握壽司）</div>
+<div class="r-booking">通常無需預約，等候10–20分鐘 · <span class="warn">請出發前確認營業狀況</span></div>
+<div class="r-transit"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>難波站步行5分鐘，道頓堀河旁</div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- ═══════════════════════════════ DAY 4 ═══════════════════════════════ -->
+<div class="day-row" style="margin-top:32px">
+<div class="day-label">
+<div class="day-num">4</div>
+<div class="day-info">
+<span class="day-title">大阪城·道頓堀</span>
+<span class="day-date">5/27 Thu</span>
+<span class="day-city-badge osaka">大阪</span>
+</div>
+</div>
+<div style="flex:1">
+<div class="activities-grid">
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">09:00</span>
+<span class="name">大阪城天守閣</span>
+<span class="tag">歷史</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p class="hours">開放時間：09:00–17:00 · 天守閣門票 ¥600/人 · 公園免費</p>
+<p class="tip">可搭電梯上頂樓（長輩友善）俯瞰大阪城全景。公園大草地適合休憩</p>
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>地鐵中央線/谷町線 → 谷町四丁目站 步行10分鐘</p>
+<p><a href="https://www.osakacastle.net" target="_blank" class="book-btn">官方網站</a></p>
+</div>
+</details>
+</article>
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">11:30</span>
+<span class="name">黑門市場</span>
+<span class="tag food">美食</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p class="hours">開放時間：約 09:00–18:00 · 免費入場</p>
+<p class="tip">大阪廚房，熟食選擇豐富：炸蝦、章魚燒、烤雞串等，完全符合飲食限制</p>
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>地鐵堺筋線 → 日本橋站 步行2分鐘</p>
+</div>
+</details>
+</article>
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">14:00</span>
+<span class="name">心齋橋筋商店街</span>
+<span class="tag shopping">購物</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p class="hours">商店約 11:00–21:00 · 免費逛街</p>
+<p class="tip">日本最長的拱廊商店街，藥妝（松本清、SUNDRUG）、零食、潮牌一次買齊</p>
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>地鐵御堂筋線 → 心齋橋站 步行1分鐘</p>
+</div>
+</details>
+</article>
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">17:00</span>
+<span class="name">道頓堀格力高廣告牌打卡</span>
+<span class="tag">地標</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p class="hours">全天開放 · 免費 · 夜晚燈光最美（建議18:30後拍攝）</p>
+<p class="tip">在戎橋（Ebisubashi）橋上拍攝格力高跑男廣告牌，人人必打卡</p>
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>心齋橋步行5分鐘</p>
+</div>
+</details>
+</article>
+
+</div>
+
+<div class="meal-section">
+<div class="meal-label">午餐推薦（黑門市場內）</div>
+<div class="restaurant-card">
+<div class="r-name">黑門三平（海鮮定食）</div>
+<div class="r-meta">海鮮定食 · ¥1,200–2,500/人</div>
+<div class="r-tips">推薦：炸蝦定食、鮭魚鹽烤定食、海鮮天婦羅（均熟食，無牛肉）</div>
+<div class="r-booking">無需預約，直接入座</div>
+<div class="r-transit"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>黑門市場內</div>
+</div>
+<div class="meal-label" style="margin-top:12px">晚餐推薦</div>
+<div class="restaurant-card">
+<div class="r-name">金龍拉麵（道頓堀本店）</div>
+<div class="r-meta">豬骨拉麵 · ¥700–900/人 · 24小時營業</div>
+<div class="r-tips">推薦：醬油豚骨拉麵、味噌拉麵（無牛肉，豬骨湯底）。附免費泡菜</div>
+<div class="r-booking">無需預約，排隊入座</div>
+<div class="r-transit"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>道頓堀河旁，步行1分鐘</div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- ═══════════════════════════════ DAY 5 ═══════════════════════════════ -->
+<div class="day-row" style="margin-top:32px">
+<div class="day-label">
+<div class="day-num">5</div>
+<div class="day-info">
+<span class="day-title">環球影城</span>
+<span class="day-date">5/28 Fri</span>
+<span class="day-city-badge osaka">大阪</span>
+</div>
+</div>
+<div style="flex:1">
+<div class="activities-grid">
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">08:30</span>
+<span class="name">日本環球影城（USJ）全天</span>
+<span class="tag usj">USJ</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p class="hours">開放時間：通常 09:00–21:00（依日期調整） · 建議全天遊玩</p>
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>2027年 5/28 時 USJ 25週年「Discover U!!!」活動預計仍在進行中（2027/3/30截止，請確認）</p>
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>JR夢咲線 → ユニバーサルシティ站 下車步行2分鐘</p>
+<p><a href="https://www.usj.co.jp/tw/" target="_blank" class="book-btn usj-btn">USJ 官方票務</a></p>
+<p class="warn">門票建議至少出發前2–3個月在官網預購，旺季可能售完</p>
+</div>
+</details>
+</article>
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">09:00</span>
+<span class="name">超級任天堂世界</span>
+<span class="tag usj">必玩</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p class="tip">全球最受歡迎的任天堂主題區，瑪利歐賽車、耀西探險必玩。建議開園前排隊或購買Express Pass</p>
+<p class="warn">入場需另外預約「入場整理券」（免費），進場後再取得，請注意官網說明</p>
+</div>
+</details>
+</article>
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">11:00</span>
+<span class="name">哈利波特魔法世界</span>
+<span class="tag usj">必玩</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p class="tip">霍格華茲城堡、奧利凡德魔杖店，必喝奶油啤酒（¥700左右，溫熱版冬季限定）</p>
+<p class="tip">阿嬤可在此區坐下休息，環境溫馨，適合長輩慢逛</p>
+</div>
+</details>
+</article>
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">15:00</span>
+<span class="name">侏羅紀世界·好萊塢區</span>
+<span class="tag usj">必玩</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p class="tip">2026年新推出「侏羅紀世界之旅」設施預計延續至 2027年8月，務必體驗</p>
+<p class="tip">好萊塢夢幻遊行通常在下午進行，在指定區域觀賞即可</p>
+</div>
+</details>
+</article>
+
+</div>
+
+<div class="usj-banner">
+<h4>USJ 重要提醒</h4>
+<ul>
+<li>門票：一日門票約 ¥9,400–10,400/人（依年齡與日期，請至官網確認最新價格）</li>
+<li>Express Pass：可加購快速通關票，4項設施約 ¥5,000–9,000/人</li>
+<li>飲食：園區內餐廳選擇豐富，有雞肉、豬肉、海鮮選項，請指定無牛肉料理</li>
+<li>預約：部分設施（任天堂世界）需入場整理券，當日限量，請開園後立即預約</li>
+<li>無障礙：園區提供輪椅租借（¥1,200/日）及長輩優先通道，適合攜帶阿嬤遊玩</li>
+<li>官網：<a href="https://www.usj.co.jp/tw/" target="_blank">www.usj.co.jp/tw</a></li>
+</ul>
+</div>
+
+<div class="meal-section">
+<div class="meal-label">園內餐廳推薦</div>
+<div class="restaurant-card">
+<div class="r-name">Leaky Cauldron（哈利波特區）</div>
+<div class="r-meta">西式料理 · ¥1,500–2,500/人</div>
+<div class="r-tips">推薦：雞肉派、蘑菇濃湯、奶油啤酒（全為熟食，無牛肉選項）</div>
+<div class="r-booking">開放座位制，建議非尖峰時段用餐</div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- ═══════════════════════════════ DAY 6 ═══════════════════════════════ -->
+<div class="day-row" style="margin-top:32px">
+<div class="day-label">
+<div class="day-num">6</div>
+<div class="day-info">
+<span class="day-title">大阪悠遊</span>
+<span class="day-date">5/29 Sat</span>
+<span class="day-city-badge osaka">大阪</span>
+</div>
+</div>
+<div style="flex:1">
+<div class="activities-grid">
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">10:00</span>
+<span class="name">通天閣·新世界</span>
+<span class="tag">地標</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p class="hours">通天閣開放：10:00–20:00 · 展望台門票 ¥1,000/人</p>
+<p class="tip">摸比利肯神像腳底可帶來好運！新世界串炸一條街是大阪傳統美食發源地</p>
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>地鐵堺筋線 → 恵美須町站 步行3分鐘</p>
+<p><a href="https://www.tsutenkaku.co.jp" target="_blank" class="book-btn">通天閣官網</a></p>
+</div>
+</details>
+</article>
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">12:30</span>
+<span class="name">天王寺動物園 / 阿倍野 Harukas</span>
+<span class="tag">休閒</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p class="hours">天王寺動物園：09:30–17:00 · ¥500/人（65歲以上免費）</p>
+<p class="tip">阿嬤免費入場！阿倍野 Harukas 300（日本最高大廈）展望台可360度俯瞰大阪，適合家族拍照</p>
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>JR/地鐵 → 天王寺站 步行5分鐘</p>
+<p class="warn">Harukas 展望台費用約 ¥2,000/人，請出發前確認</p>
+</div>
+</details>
+</article>
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">15:30</span>
+<span class="name">難波·道頓堀 最後血拼</span>
+<span class="tag shopping">購物</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p class="tip">最後一輪採購伴手禮：龍角散、虎屋羊羹、資生堂、DHC 等藥妝好物</p>
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>地鐵御堂筋線 → 難波站</p>
+</div>
+</details>
+</article>
+
+</div>
+
+<div class="meal-section">
+<div class="meal-label">午餐推薦（新世界串炸）</div>
+<div class="restaurant-card">
+<div class="r-name">新世界 達摩串炸（だるま）</div>
+<div class="r-meta">串炸 · ¥1,500–2,500/人 · 新世界名店</div>
+<div class="r-tips">推薦：蝦串、蔬菜炸串、章魚串（皆熟食，無牛肉選項多）</div>
+<div class="r-booking">無需預約，現場排隊 · 注意：炸醬不可沾兩次（衛生規定）</div>
+<div class="r-transit"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>通天閣步行3分鐘</div>
+</div>
+<div class="meal-label" style="margin-top:12px">告別晚餐推薦</div>
+<div class="restaurant-card">
+<div class="r-name">蟹道樂（道頓堀本店）</div>
+<div class="r-meta">螃蟹料理 · ¥5,000–12,000/人 · 大阪頂級海鮮</div>
+<div class="r-tips">推薦：螃蟹刺身（如不吃生食可選螃蟹火鍋、炭烤蟹腳全熟料理）</div>
+<div class="r-booking">強烈建議提前預約 · <a href="https://douraku.co.jp" target="_blank">官網預約</a> · <span class="warn">請提前告知無牛肉、熟食需求</span></div>
+<div class="r-transit"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>難波站步行5分鐘，道頓堀螃蟹招牌超顯眼</div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- ═══════════════════════════════ DAY 7 ═══════════════════════════════ -->
+<div class="day-row" style="margin-top:32px">
+<div class="day-label">
+<div class="day-num">7</div>
+<div class="day-info">
+<span class="day-title">梅田·返台</span>
+<span class="day-date">5/30 Sun</span>
+<span class="day-city-badge osaka">大阪→高雄</span>
+</div>
+</div>
+<div style="flex:1">
+<div class="activities-grid">
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">09:00</span>
+<span class="name">梅田 Hep Five 摩天輪 / 大丸百貨</span>
+<span class="tag shopping">購物</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p class="hours">Hep Five 摩天輪：11:00–22:45 · ¥600/人 · 大丸百貨10:00開店</p>
+<p class="tip">行程最後半天，梅田百貨補貨好時機！阿嬤可在地下街慢慢走，不費力</p>
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>地鐵御堂筋線 → 梅田站 步行5分鐘</p>
+</div>
+</details>
+</article>
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">14:00</span>
+<span class="name">前往關西機場 KIX</span>
+<span class="tag transit">交通</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3h-8l-2 4h12z"/></svg>難波站 → Rapi:t 特急 → 關西機場，約40分鐘 · ¥1,430/人</p>
+<p class="tip">建議起飛前3小時抵達機場辦理登機手續，4人行李建議預留充裕時間</p>
+</div>
+</details>
+</article>
+
+<article class="activity-card">
+<div class="card-summary">
+<span class="time">20:35</span>
+<span class="name">KIX 起飛返回高雄</span>
+<span class="tag transit">航班</span>
+</div>
+<details class="card-details">
+<summary>查看詳情</summary>
+<div class="card-body">
+<p><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9c7a5a" stroke-width="2"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0112 2a8 8 0 018 8.2c0 7.3-8 11.8-8 11.8z"/></svg>中華航空 CI152 · KIX 20:35 → KHH 22:50（約3h15m）</p>
+<p class="warn">班機時刻請以中華航空官網最新資訊為準</p>
+</div>
+</details>
+</article>
+
+</div>
+
+<div class="meal-section">
+<div class="meal-label">早餐推薦（飯店附近）</div>
+<div class="restaurant-card">
+<div class="r-name">難波 麥當勞 / 羅多倫咖啡（輕食早餐）</div>
+<div class="r-meta">輕食早餐 · ¥400–800/人</div>
+<div class="r-tips">最後一天輕鬆吃，保留胃口在機場免稅區 · 可購買日本限定零食伴手禮</div>
+</div>
+</div>
+</div>
+</div>
+
+</main>
+
+<!-- ═══════════════════════════════ CONCIERGE ═══════════════════════════════ -->
+<footer class="concierge">
+<h2>行前準備 — 旅遊管家</h2>
+<div class="concierge-grid">
+
+<div class="concierge-card">
+<h3>行李清單</h3>
+<ul>
+<li>護照（有效期限須超過6個月）</li>
+<li>ICOCA 交通卡（或 Suica，可在 KIX 購買）</li>
+<li>日圓現金（建議每人備 ¥30,000–50,000）</li>
+<li>信用卡（VISA/Master，大型店可刷卡）</li>
+<li>輕薄防曬衣（5月大阪約27°C，偶有陣雨）</li>
+<li>折疊雨傘（梅雨季節前後，備用必需）</li>
+<li>舒適步行鞋（每日步行8,000–12,000步）</li>
+<li>手機日本電話卡或 Wi-Fi 分享器</li>
+<li>轉接插頭（日本為兩腳扁插）</li>
+<li>常備藥品（腸胃藥、感冒藥、止痛藥）</li>
+<li>USJ門票列印或存入手機</li>
+</ul>
+</div>
+
+<div class="concierge-card">
+<h3>預算參考（4人/7天）</h3>
+<ul>
+<li>機票：TWD 16,362/人 × 4 ≈ TWD 65,448</li>
+<li>京都飯店（2晚）：包含於已訂</li>
+<li>大阪飯店（4晚）：TWD 11,393 共4晚</li>
+<li>USJ門票：¥9,400–10,400/人 × 4</li>
+<li>交通（JR/電車）：約 ¥3,000–5,000/人</li>
+<li>餐飲：約 ¥2,000–3,000/人/天</li>
+<li>景點門票：約 ¥3,000–5,000/人（全程）</li>
+<li>溫泉（有馬）：約 ¥1,500–3,000/人</li>
+<li>購物伴手禮：依個人預算</li>
+<li style="color:#c0855a;font-weight:600">所有價格請以出發前實際查詢為準</li>
+</ul>
+</div>
+
+<div class="concierge-card">
+<h3>當地禮儀與注意事項</h3>
+<ul>
+<li>電車上請勿講電話、保持安靜</li>
+<li>垃圾請帶走，日本街上幾乎無垃圾桶</li>
+<li>進入神社寺廟前請於手水舍淨手</li>
+<li>溫泉裸湯禁止穿泳衣，需全裸入浴</li>
+<li>有刺青者大多數溫泉設施不得入場</li>
+<li>餐廳用餐完畢將碗盤歸位是禮貌</li>
+<li>小費文化：日本不需給小費</li>
+<li>拍照前請確認是否允許（神社部分區域禁拍）</li>
+<li>USJ：禁止自拍棒、部分設施有身高限制</li>
+<li>藥妝購物滿 ¥5,000 可申請退稅（需護照）</li>
+</ul>
+</div>
+
+<div class="concierge-card">
+<h3>貨幣與支付</h3>
+<p>
+<strong>匯率參考：</strong>TWD 1 ≈ JPY 4.5–5（出發前請確認當日匯率）<br><br>
+<strong>ICOCA 卡：</strong>關西地區最通用，電車/地鐵/便利商店均可使用，可於 KIX 抵達當天購買（¥2,000起，含¥500保證金）<br><br>
+<strong>現金建議：</strong>日本部分小店、神社參拜費、溫泉現金支付，每人建議備 ¥30,000–50,000<br><br>
+<strong>信用卡：</strong>大型百貨、USJ、連鎖餐廳普遍接受 VISA/Mastercard，刷卡前確認有無手續費<br><br>
+<strong>退稅：</strong>同一店家購物滿 ¥5,000（未稅），出示護照可辦理免稅，機場出境時需配合查驗
+</p>
+</div>
+
+</div>
+</footer>
+
+<script>
+(function renderTicNoteMetaDate(){
+var dateEl=document.getElementById('r-date');
+if(!dateEl)return;
+dateEl.textContent=new Date().toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
+})();
+</script>
+</body>
+</html>
